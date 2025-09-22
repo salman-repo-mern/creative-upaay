@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* CSS Variables for the color palette */
+:root {
+  --main-bg: #F7F8FA;
+  --sidebar-bg: #FFFFFF;
+  --card-bg: #FFFFFF;
+  --column-header-bg: #F5F5F5;
+  --primary-text: #0D062D;
+  --secondary-text: #787486;
+
+  --low-priority-bg: rgba(223, 168, 116, 0.2);
+  --low-priority-text: #D58D49;
+  --high-priority-bg: rgba(216, 114, 125, 0.1);
+  --high-priority-text: #D8727D;
+  --completed-bg: rgba(131, 194, 157, 0.2);
+  --completed-text: #68B266;
+
+  --border-color: #E0E0E0;
+  --brand-purple: #5030E5;
+  --brand-orange: #FFA500;
+  --brand-green: #8BC34A;
+}
+
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--main-bg);
+  font-family: 'Inter', sans-serif;
+  color: var(--primary-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

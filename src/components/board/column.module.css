@@ -1,0 +1,8 @@
+.column { background-color: var(--main-bg); padding: 1rem; border-radius: 1rem; width: 100%; }
+.columnHeader { display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; margin-bottom: 1rem; border-bottom: 3px solid; }
+.columnHeader h3 { font-weight: 600; }
+.columnHeader.todo { border-color: var(--brand-purple); }
+.columnHeader.onProgress { border-color: var(--brand-orange); }
+.columnHeader.done { border-color: var(--brand-green); }
+.taskCount { background-color: var(--column-header-bg); font-size: 0.875rem; font-weight: 600; padding: 0.25rem 0.5rem; border-radius: 6px; }
+.taskList { display: flex; flex-direction: column; gap: 1rem; min-height: 400px; }

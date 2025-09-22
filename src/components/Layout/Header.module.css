@@ -1,0 +1,11 @@
+.header { display: flex; align-items: center; justify-content: space-between; padding: 1rem; background-color: var(--sidebar-bg); border-bottom: 1px solid var(--border-color); }
+.headerLeft, .headerRight, .inviteSection, .userStack, .viewToggle { display: flex; align-items: center; gap: 0.75rem; }
+.title { font-size: 1.5rem; font-weight: 600; }
+.iconButton { padding: 0.4rem; color: var(--brand-purple); background-color: #5030e51a; border-radius: 6px; border: none; cursor: pointer; }
+.inviteSection span { font-weight: 500; color: var(--secondary-text); }
+.userStack img { width: 32px; height: 32px; border-radius: 50%; border: 2px solid white; margin-left: -12px; }
+.userStack .userMore { width: 32px; height: 32px; border-radius: 50%; border: 2px solid white; margin-left: -12px; background-color: #fce7e7; color: #d8727d; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 600; }
+.shareButton { background-color: var(--brand-purple); color: white; padding: 0.75rem 1rem; border-radius: 6px; border: none; display: flex; align-items: center; gap: 0.5rem; font-weight: 500; }
+.viewToggle { border-left: 1px solid var(--border-color); margin-left: 1rem; padding-left: 1rem; }
+.viewToggle button { padding: 0.5rem; border: none; background: transparent; border-radius: 6px; cursor: pointer; }
+.viewToggle button.active { background-color: var(--brand-purple); color: white; }

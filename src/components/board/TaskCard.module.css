@@ -1,0 +1,28 @@
+.card { background-color: var(--card-bg); padding: 1rem; border-radius: 0.75rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05); border: 1px solid var(--border-color); cursor: grab; }
+.cardHeader { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem; }
+.cardHeader button { background: none; border: none; color: var(--secondary-text); cursor: pointer; }
+.priority { font-size: 0.75rem; font-weight: 500; padding: 0.25rem 0.75rem; border-radius: 6px; }
+.priority.low { background-color: var(--low-priority-bg); color: var(--low-priority-text); }
+.priority.high { background-color: var(--high-priority-bg); color: var(--high-priority-text); }
+.priority.completed { background-color: var(--completed-bg); color: var(--completed-text); }
+.cardTitle { font-weight: 700; font-size: 1.125rem; color: var(--primary-text); }
+.cardDescription { font-size: 0.875rem; color: var(--secondary-text); margin-top: 0.25rem; }
+.cardFooter { display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; }
+.cardStats { display: flex; align-items: center; gap: 1rem; font-size: 0.875rem; color: var(--secondary-text); }
+.cardStats span { display: flex; align-items: center; gap: 0.25rem; }
+.userStack {
+  display: flex;
+  align-items: center;
+}
+
+.userStack img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid white;
+  margin-left: -10px;
+}
+
+.userStack img:first-child {
+  margin-left: 0;
+}

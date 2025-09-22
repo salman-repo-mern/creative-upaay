@@ -1,0 +1,24 @@
+.appContainer {
+  display: flex;
+  height: 100vh;
+  background-color: var(--main-bg);
+}
+
+.mainContent {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.boardContainer {
+  flex-grow: 1;
+  padding: 1.5rem;
+  overflow: auto;
+}
+
+.boardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  height: 100%;
+}
